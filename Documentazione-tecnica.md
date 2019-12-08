@@ -1,6 +1,6 @@
 1. Introduzione
 
-1.1 Propositi
+ 1.1 Propositi
 
 Il proposito di questo documento è quello di specificare i requisiti dell'applicazione Progetto-TPI da noi creata per facilitarne
 la realizzazione e la documentazione. Questo documento è redatto seguendo le indicazioni contenute nel documento IEEE Std 830-1993.
